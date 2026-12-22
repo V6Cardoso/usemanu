@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR" class="clara">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manu: a IA que ensina a cozinhar por voz</title>
+<meta name="description" content="Manu é uma IA que ensina a cozinhar por voz, enquanto vê o que você está fazendo. Converse com ela na página.">
+<meta name="theme-color" content="#F3F3F0">
+<link rel="canonical" href="https://usemanu.victorcardoso.dev.br/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Manu"><meta property="og:title" content="Manu: a IA que ensina a cozinhar por voz"><meta property="og:description" content="Manu é uma IA que ensina a cozinhar por voz, enquanto vê o que você está fazendo. Converse com ela na página."><meta property="og:url" content="https://usemanu.victorcardoso.dev.br/"><meta property="og:image" content="https://usemanu.victorcardoso.dev.br/estatico/capa-cozinha.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="./estatico/icone.svg">
+<link rel="preload" href="./estatico/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./estatico/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./estatico/estilo.css?0dfb863d">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://usemanu.victorcardoso.dev.br/#site","url":"https://usemanu.victorcardoso.dev.br/","name":"Manu","inLanguage":"pt-BR"},{"@type":"WebPage","url":"https://usemanu.victorcardoso.dev.br/","name":"Manu: a IA que ensina a cozinhar por voz","description":"Manu é uma IA que ensina a cozinhar por voz, enquanto vê o que você está fazendo. Converse com ela na página.","inLanguage":"pt-BR","isPartOf":{"@id":"https://usemanu.victorcardoso.dev.br/#site"},"author":{"@type":"Person","name":"Victor Cardoso","url":"https://victorcardoso.dev.br"}}]}</script>
+</head>
+<body class="cozinha">
+<a class="pular" href="#texto">Pular para o texto</a>
+<header class="topo">
+  <a class="nome" href="./">Manu</a>
+  <a href="./" aria-current="page">Cozinha</a>
+  <a href="pro/" >Indústria</a>
+  <button data-apresentar>Apresentação</button>
+  <a class="contato" href="https://www.linkedin.com/in/v6cardoso" rel="noopener" target="_blank">Contato</a>
+</header>
+<main>
+<h1>Manu é uma IA que ensina a cozinhar por voz, enquanto vê o que você está fazendo.</h1>
+<section class="sessao" aria-label="Converse com a Manu">
+  <div class="conversa">
+    <p class="convite">Faça um omelete com ela. Responda como falaria na cozinha, ou escolha o que a câmera vê.</p>
+    <p class="voce"></p>
+    <p class="fala" aria-live="polite">Vamos fazer um omelete. Separe dois ovos, sal, manteiga, uma tigela, um garfo e uma frigideira.</p>
+    <form><input id="resposta" aria-label="Sua resposta para a Manu" placeholder="Responda do seu jeito" autocomplete="off" enterkeyhint="send" maxlength="120"><button type="button" data-mic hidden>Falar</button><button>Enviar</button></form>
+    <div class="ideias" role="group" aria-label="Respostas para experimentar"></div>
+  </div>
+  <div class="lado">
+    <div><h2>O que a câmera vê</h2><p class="semimagem" hidden>Este passo não se confirma pela imagem. Ela vai perguntar.</p><ul class="ver"></ul></div>
+    <div><h2>Como ela decidiu</h2><ol class="porque"></ol></div>
+  </div>
+  <div class="barra"><div class="regua" aria-hidden="true"></div><span class="rumo"></span><button data-demo>Ver um exemplo</button><button data-zerar>Recomeçar</button><button data-voz aria-pressed="false" hidden>Ouvir a voz</button></div>
+</section>
+<noscript><style>.conversa form,.ideias,.lado,.barra{display:none}</style><p class="honesta">A conversa precisa de JavaScript. O texto abaixo conta como ela funciona.</p></noscript>
+<p class="honesta">A tarefa e as regras são as mesmas do app. Aqui, as falas são entendidas por comparação de palavras, no seu navegador, e a câmera é você quem escolhe. No app, uma IA faz as duas coisas. O botão Falar usa o reconhecimento de voz do seu navegador.</p>
+
+<div id="texto">
+<section class="parte"><h2>Por que ela existe</h2><div class="prosa"><p>Uma receita diz os ingredientes e o tempo. Não diz que a espuma da manteiga baixa quando a frigideira está no ponto, nem que o ovo quebrado em uma superfície plana solta menos casca. Isso quem cozinha sabe, e quase nunca escreve.</p><p>Aprender com alguém ao lado sempre foi o melhor jeito. A pessoa olha para a panela, percebe o que está acontecendo e fala na hora certa.</p><p>A Manu existe para que esse tipo de ajuda não dependa de ter alguém por perto.</p></div></section>
+<section class="parte"><h2>Como ela aprende</h2><div><ul class="itens"><li><h3>Alguém cozinha uma vez.</h3><p>Com o celular ou com os óculos, explicando em voz alta.</p></li><li><h3>O app separa os passos.</h3><p>Ele divide o vídeo nas pausas da fala e sugere o texto de cada passo. A pessoa corrige.</p></li><li><h3>Quem quer aprender cozinha com a Manu.</h3><p>No próprio ritmo, e com as mãos na comida.</p></li></ul></div></section>
+<section class="parte"><h2>Um passo, por dentro</h2><div><p>Uma receita, para a Manu, não é um texto corrido. Cada passo guarda o que ela fala, o que a câmera precisa ver, o que costuma dar errado e o que perguntar quando a imagem não basta. Este é um passo do omelete acima.</p><dl class="ficha"><div><dt>O que ela fala</dt><dd>Tampe e deixe em fogo baixo por cerca de três minutos, até não sobrar nenhuma parte líquida. Na dúvida, deixe mais um minuto.</dd></div><div><dt>O que ela procura</dt><dd>Nada.<small>A imagem não prova este passo. Por isso, quem decide é você.</small></dd></div><div class="cuidado"><dt>Cuidado</dt><dd>Não sirva com partes líquidas.<small>Ela lembra disto antes de seguir, sempre.</small></dd></div><div><dt>Se não der para ver</dt><dd>Já está firme, sem nenhuma parte líquida?<small>Pergunta depois de 3 minutos.</small></dd></div><div><dt>Ferramenta</dt><dd>Tampa</dd></div></dl></div></section>
+<section class="parte"><h2>Como ela decide</h2><div><ul class="itens"><li><h3>Olha duas vezes antes de seguir.</h3><p>Uma imagem só engana: a mão passa na frente, a foto sai borrada. Ela só avança quando duas olhadas seguidas concordam.</p></li><li><h3>Pergunta quando não vê.</h3><p>Se não enxerga, ela diz que não enxerga. Dúvida nunca vira aprovação.</p></li><li><h3>Não passa por um cuidado sem resposta.</h3><p>Mesmo que a imagem pareça certa, um passo de cuidado só termina quando você confirma.</p></li><li><h3>Aceita qualquer resposta.</h3><p>Não há comandos para decorar. “Já soltei os dois” ou “estou no passo cinco” dizem onde você está, e ela continua dali.</p></li><li><h3>Trabalha dentro do seu celular.</h3><p>A análise padrão roda no próprio aparelho, e o vídeo da sua cozinha não precisa sair dele. Um modo na nuvem existe, e só funciona se você ligar.</p></li></ul></div></section>
+<section class="parte"><h2>O que ela ainda não faz</h2><div><ul class="itens"><li><h3>Ela não prova o que a imagem não mostra.</h3><p>Temperatura, cheiro e gosto continuam com você. Ela ajuda a ver, e a decisão de servir é sua.</p></li><li><h3>Ela não percebe sozinha que você mudou de passo.</h3><p>A câmera compara cada imagem com o passo em andamento. Se você pulou adiante, precisa contar.</p></li><li><h3>Ela ainda não está à venda.</h3><p>O app para Android está em teste. O de iPhone vem depois.</p></li></ul></div></section>
+<section class="parte"><h2>Celular ou óculos</h2><div class="prosa"><p>Ela funciona com o celular apoiado por perto. Se você tiver os óculos Ray-Ban Meta, pode usar a câmera deles. As lentes não têm tela: tudo acontece por voz.</p></div></section>
+</div>
+<section class="fim"><h2>Quer testar a Manu na sua cozinha?</h2><p><a href="https://www.linkedin.com/in/v6cardoso" rel="noopener" target="_blank">Fale com o Victor</a></p><p class="outra">Na indústria, a Manu Pro aprende com o especialista e ensina quem está chegando. <a href="pro/">Conhecer a Manu Pro</a></p></section>
+</main>
+<footer><p>Criado por <a href="https://victorcardoso.dev.br">Victor Cardoso</a>, em São Paulo.</p><p>Projeto independente, sem vínculo com a Meta ou a Ray-Ban, marcas dos seus donos.</p></footer>
+<dialog id="apresentacao" aria-label="Apresentação">
+<section class="slide"><h2>Manu é uma IA que ensina a cozinhar por voz, enquanto vê o que você está fazendo.</h2><p>Apresentação da Manu</p></section>
+<section class="slide" hidden><h2>Uma receita não sabe o que está acontecendo na sua panela.</h2><p>Quem cozinha há anos sabe quando a manteiga está no ponto e como quebrar o ovo sem cair casca. Quase nunca escreve isso.</p></section>
+<section class="slide" hidden><h2>Uma conversa, não um vídeo.</h2><dl class="troca"><div><dt>Você</dt><dd>A manteiga já derreteu.</dd></div><div class="manu"><dt>Manu</dt><dd>Certo. Despeje os ovos batidos na frigideira.</dd></div><div><dt>Você</dt><dd>Posso pular o tempo tampado?</dd></div><div class="manu"><dt>Manu</dt><dd>Não sirva com partes líquidas. Já está firme, sem nenhuma parte líquida?</dd></div></dl></section>
+<section class="slide" hidden><h2>Alguém cozinha uma vez. A Manu ensina quantas vezes for preciso.</h2><p>O app separa a gravação em passos e sugere o texto de cada um. A pessoa corrige, e a receita está pronta para ensinar.</p></section>
+<section class="slide" hidden><h2>Quando não vê, ela pergunta.</h2><p>Ela só segue sozinha quando duas olhadas concordam. Em um passo de cuidado, espera a sua resposta. A análise padrão roda no celular.</p></section>
+<section class="slide" hidden><h2>Hoje ela funciona em um celular Android, em teste.</h2><p>O próximo trabalho é reconhecer melhor o que a câmera mostra. O app para iPhone vem depois.</p></section>
+<section class="slide" hidden><h2>Quer testar a Manu na sua cozinha?</h2><p>Victor Cardoso, usemanu.victorcardoso.dev.br</p></section>
+<div class="comando"><button data-antes>Voltar</button><button data-depois>Avançar</button><span class="conta" aria-live="polite"></span><button data-fechar>Fechar</button></div>
+</dialog>
+<script type="application/json" id="dados">{"tarefa":{"id":"omelete","nome":"Omelete simples","antes_de_comecar":"Vamos fazer um omelete. Separe dois ovos, sal, manteiga, uma tigela, um garfo e uma frigideira.","passos":[{"id":"higiene","instrucao":"Lave as mãos e deixe a bancada limpa.","concluido_quando":null,"erros_possiveis":[],"se_nao_der_para_ver":"Já lavou as mãos?","titulo":"Lavar as mãos"},{"id":"quebrar-ovos","instrucao":"Quebre dois ovos na tigela.","concluido_quando":"há dois ovos crus, sem casca, dentro de uma tigela","erros_possiveis":[{"ver":"pedaço de casca de ovo dentro da tigela","dizer":"Parece que caiu um pedaço de casca na tigela. Dá uma olhada?"},{"ver":"apenas um ovo na tigela","dizer":"Só estou vendo um ovo. Coloque mais um."}],"se_nao_der_para_ver":"Os dois ovos já estão na tigela, sem casca?","titulo":"Quebrar os ovos","peca":"2 ovos","ferramenta":"Tigela","dica":"Quebre em uma superfície plana, não na borda da tigela. Cai menos casca."},{"id":"bater-ovos","instrucao":"Coloque uma pitada de sal e bata os ovos com o garfo até misturar bem.","concluido_quando":"gema e clara estão misturadas em um líquido amarelo uniforme","erros_possiveis":[],"se_nao_der_para_ver":"Já colocou o sal e misturou bem?","titulo":"Bater com sal","peca":"Sal","ferramenta":"Garfo"},{"id":"aquecer-manteiga","instrucao":"Lave as mãos de novo. Depois, coloque uma colher de manteiga na frigideira, em fogo médio.","concluido_quando":"há manteiga derretida na frigideira","erros_possiveis":[{"ver":"manteiga marrom-escura ou queimada, ou muita fumaça na frigideira","dizer":"A manteiga parece estar queimando. Abaixe o fogo."}],"se_nao_der_para_ver":"A manteiga já derreteu?","titulo":"Derreter a manteiga","peca":"Manteiga","ferramenta":"Frigideira","dica":"Quando a espuma baixar, a frigideira está no ponto."},{"id":"despejar-ovos","instrucao":"Despeje os ovos na frigideira e espalhe por igual.","concluido_quando":"a mistura de ovos cobre o fundo da frigideira","erros_possiveis":[],"se_nao_der_para_ver":"Os ovos já estão espalhados na frigideira?","titulo":"Despejar os ovos","ferramenta":"Frigideira"},{"id":"cozinhar","instrucao":"Tampe e deixe em fogo baixo por cerca de três minutos, até não sobrar nenhuma parte líquida. Na dúvida, deixe mais um minuto.","concluido_quando":null,"erros_possiveis":[],"se_nao_der_para_ver":"Já está firme, sem nenhuma parte líquida?","pergunta_apos":180,"titulo":"Cozinhar tampado","ferramenta":"Tampa","cuidado":"Não sirva com partes líquidas."},{"id":"servir","instrucao":"Dobre o omelete ao meio, passe para o prato e desligue o fogo.","concluido_quando":"há um omelete dobrado em um prato","erros_possiveis":[],"se_nao_der_para_ver":"Já serviu e desligou o fogo?","titulo":"Dobrar e servir","ferramenta":"Prato"}]},"falas":{"":["está tudo aqui"],"higiene":["já lavei"],"quebrar-ovos":["já quebrei os dois ovos","tem algum jeito de não cair casca?"],"bater-ovos":["já bati os ovos","repete"],"aquecer-manteiga":["a manteiga derreteu","como sei que está no ponto?"],"despejar-ovos":["já despejei","quantos passos faltam?"],"cozinhar":["posso pular essa parte?","quanto tempo?","está firme"],"servir":["já servi","volta"]},"roteiro":[["diz","está tudo aqui"],["diz","já lavei"],["ve",1],["ve","pronto"],["diz","já bati os ovos"],["diz","como sei que está no ponto?"],["diz","a manteiga derreteu"],["ve","pronto"],["diz","posso pular essa parte?"]]}</script>
+<script type="module" src="./estatico/app.js?0dfb863d"></script>
+</body>
+</html>
